@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","0","get started link","chromium","2026-08-03","skipped","2026-08-03","","example.spec.ts","",""
+"","12","has title","chromium","2026-08-03","skipped","2026-08-03","","example.spec.ts","",""
+"","28446","user login test","chromium","2026-08-03","passed","2026-08-03","","Login.spec.ts","",""
+"","25873","user registration test","webkit","2026-08-01","failed","2026-08-01","","Registration.spec.ts","",""
+"","16631","user registration test","firefox","2026-08-01","failed","2026-08-01","","Registration.spec.ts","",""
+"","12544","user registration test","chromium","2026-08-03","passed","2026-08-03","","Registration.spec.ts","",""

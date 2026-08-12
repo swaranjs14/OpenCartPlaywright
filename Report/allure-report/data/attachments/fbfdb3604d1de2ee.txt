@@ -1,0 +1,4 @@
+Error is occured while clicking "my account" :Error: locator.click: Test ended.
+Call log:
+  - waiting for locator('span:has-text("My Account")')
+
