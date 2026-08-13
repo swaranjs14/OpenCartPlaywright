@@ -1,1 +1,1 @@
-[{"data":{"run":6,"retry":26}}]
+[{"buildOrder":4,"reportUrl":"http://localhost:8080/job/opencartplaywright-local/4/allure","reportName":"AllureReport","data":{"run":15,"retry":96}},{"buildOrder":3,"reportUrl":"http://localhost:8080/job/opencartplaywright-local/3/allure","reportName":"AllureReport","data":{"run":15,"retry":94}}]
